@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tax Calculator</title>
+    <meta name="description" content="Calculate tax amounts and totals quickly and easily.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <section class="calculator">
+            <div class="header">
+                <div class="logo">TC</div>
+                <h1>Tax Calculator</h1>
+                <p>Calculate your tax in seconds.</p>
+            </div>
+
+            <form id="taxForm">
+                <label for="amount">Amount before tax (AED)</label>
+                <input type="number" id="amount" min="0" step="0.01"
+                    placeholder="Enter amount" required>
+
+                <label for="taxRate">Tax rate (%)</label>
+                <input type="number" id="taxRate" min="0" max="100"
+                    step="0.01" value="5" required>
+
+                <button type="submit">Calculate Tax</button>
+            </form>
+
+            <div id="error" class="error" role="alert"></div>
+
+            <section id="results" class="results" aria-live="polite" hidden>
+                <h2>Calculation Results</h2>
+                <div class="result-row">
+                    <span>Amount before tax</span>
+                    <strong id="baseAmount">AED 0.00</strong>
+                </div>
+                <div class="result-row">
+                    <span>Tax amount</span>
+                    <strong id="taxAmount">AED 0.00</strong>
+                </div>
+                <div class="result-row total">
+                    <span>Total including tax</span>
+                    <strong id="totalAmount">AED 0.00</strong>
+                </div>
+            </section>
+
+            <footer>Tax Calculator | Final Project</footer>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
