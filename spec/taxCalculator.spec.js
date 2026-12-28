@@ -26,4 +26,12 @@ describe("Tax Calculator", function () {
         }).toThrowError();
     });
 
+    it("calculates decimal amounts correctly", function () {
+        expect(calculateTax(50.50, 10)).toBe(5.05);
+    });
+
+    it("calculates 100% tax correctly", function () {
+        expect(calculateTax(100, 100)).toBe(100);
+    });
+
 });
