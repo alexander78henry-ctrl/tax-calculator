@@ -15,7 +15,9 @@ function calculateTotal(amount, taxRate) {
 }
 
 if (typeof module !== "undefined" && module.exports) {
+    if (typeof module !== "undefined" && module.exports) {
     module.exports = { calculateTax, calculateTotal };
+}
 }
 
 if (typeof document !== "undefined") {
